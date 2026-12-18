@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="maGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="55%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#090b12" />
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="url(#maGrad)" stroke-width="2.5" />
+  <path
+    d="M15 44V20h5.2l7.8 13.6L35.8 20H41v24h-4.6V28.4l-6.6 11.4h-3.6l-6.6-11.4V44H15Z"
+    fill="#f8fafc"
+  />
+  <path
+    d="M44.5 44 49 20h4.5l-4.5 24h-4.5Z"
+    fill="url(#maGrad)"
+  />
+</svg>
